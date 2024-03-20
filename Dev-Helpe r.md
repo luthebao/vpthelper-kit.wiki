@@ -1,6 +1,6 @@
-`dev-helper.py`
+# `dev-helper.py`
 
-### Mình tạo phần mềm này để giúp các dev dễ dàng hơn trong việc lấy toạ độ game.
+Mình tạo phần mềm này để giúp các dev dễ dàng hơn trong việc lấy toạ độ game.
 
 # Tính năng
 
