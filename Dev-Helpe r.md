@@ -8,7 +8,7 @@ Mình tạo phần mềm này để giúp các dev dễ dàng hơn trong việc 
 2. Crop ảnh và convert sang chuỗi Base 64
 3. Có thể bug bay bằng 1 nút
 
-## Libs
+# Libs
 
 1. Sử dụng *tkinter* làm UI
 2. Sử dụng *helperkit.py*
